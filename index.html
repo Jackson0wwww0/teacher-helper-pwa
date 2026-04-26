@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Помощник учителя</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+<div class="app">
+    <header class="header">
+        <h1>📊 Помощник учителя</h1>
+        <p>Расчёт качества знаний и обученности</p>
+        <button class="theme-btn" onclick="toggleTheme()">🌙 Тёмная тема</button>
+    </header>
+
+    <section class="card">
+        <h2>Ввод данных</h2>
+
+        <input id="className" placeholder="Класс, например 5Б">
+        <input id="five" type="number" placeholder="Пятёрок">
+        <input id="four" type="number" placeholder="Четвёрок">
+        <input id="three" type="number" placeholder="Троек">
+        <input id="two" type="number" placeholder="Двоек">
+
+        <button onclick="addClass()">Добавить класс</button>
+    </section>
+
+    <section class="card" id="analysis">
+        🟡 Добавьте класс, чтобы увидеть автоанализ
+    </section>
+
+    <section class="card">
+        <h2>📚 Введённые классы</h2>
+        <div id="classList"></div>
+    </section>
+
+    <section class="card" id="stats">
+        Статистика появится после расчёта.
+    </section>
+
+    <button class="danger" onclick="clearAll()">Очистить всё</button>
+</div>
+
+<script src="app.js"></script>
+<script>
+    if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.register("service-worker.js");
+    }
+</script>
+
+<script src="app.js"></script>
+</body>
+</html>

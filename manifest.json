@@ -1,0 +1,9 @@
+{
+    "name": "Помощник учителя",
+    "short_name": "Помощник",
+    "start_url": "index.html",
+    "display": "standalone",
+    "background_color": "#eef3f8",
+    "theme_color": "#1d3557",
+    "icons": []
+}
